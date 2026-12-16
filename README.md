@@ -1,5 +1,7 @@
 # Creators.app | PurpleMerit frontend assignment
 
+**Live demo:** [Open the deployed app](https://purplemerit-assignment-kappa.vercel.app)
+
 A frontend implementation of the Figma creator registration, login, and booking flows. Built with Next.js, React, TypeScript, and Tailwind CSS.
 
 ## Run locally
