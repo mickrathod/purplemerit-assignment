@@ -7,7 +7,7 @@ A frontend implementation of the Figma creator registration, login, and booking 
 Use Node.js 20.9 or newer. Run these commands from the project folder:
 
 ```sh
-npm ci
+npm install
 npm run dev
 ```
 
